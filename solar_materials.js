@@ -9,7 +9,7 @@ const allProducts = [
   },
   {
     name: "Deye 5.12kWh Lithium-Ion Solar Battery",
-    image: "deye_5_12kwh_lithium_battery.png",
+    image: "IMAGES/deye_5_12kwh_lithium_battery.PNG",
     price: 580000,
     rating: "",
     description: "Deye 5.12kWh lithium-ion battery designed for efficient solar energy storage and reliable backup power. It stores electricity generated from solar panels or other compatible charging sources for use when needed. Suitable for compatible hybrid inverter systems, with provision for expandable storage through parallel connection of compatible batteries."
