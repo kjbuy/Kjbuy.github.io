@@ -2,7 +2,7 @@
 const allProducts = [
   {
     name: "Deye 6kW Hybrid Solar Inverter",
-    image: "deye_6kw_hybrid_inverter.png",
+    image: "IMAGES/deye_6kva_hybrid_inverter.JPG",
     price: 975000,
     rating: "",
     description: "Deye 6kW hybrid solar inverter designed to integrate solar panels, battery storage and utility grid power. It provides intelligent energy management, allowing users to make effective use of available solar energy while maintaining a reliable electricity supply for homes and businesses."
