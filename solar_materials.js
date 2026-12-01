@@ -16,7 +16,7 @@ const allProducts = [
   },
   {
     name: "Deye 6kW Hybrid Inverter + 5.12kWh Lithium Battery Bundle",
-    image: "deye_6kw_inverter_5_12kwh_battery_package.png",
+    image: "deye_6kva_inverter_5_12kwh_battery_package",
     price: 1550000,
     rating: "",
     description: "Complete Deye solar power package featuring a 6kW hybrid solar inverter and a 5.12kWh lithium-ion battery. This combination provides an integrated solution for solar power conversion and energy storage. The inverter manages power from compatible solar panels, battery storage and utility supply, while the lithium battery stores energy for backup use. Ideal for residential and small commercial solar installations."
