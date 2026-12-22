@@ -1,5 +1,18 @@
-
 const allProducts = [
+  {
+    name: "300W Velmax Solar Flood Light with Separate Panel",
+    image: "300w_Velmax_flood_light_with_seperate_panel.PNG",
+    price: 65000,
+    rating: "",
+    description: "300W Velmax solar LED flood light supplied with a separate solar panel for flexible outdoor mounting and bright security lighting in homes and businesses."
+  },
+  {
+    name: "GZ Sony Dual Lens Camera",
+    image: "gz_sony_dual_lens_camera.PNG",
+    price: 60000,
+    rating: "",
+    description: "GZ Sony dual-lens security camera designed for reliable wide-angle surveillance and monitoring of homes and businesses."
+  },
   {
     name: "Deye 6kVa Hybrid Solar Inverter",
     image: "deye_6kva_hybrid_inverter.JPG",
